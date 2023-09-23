@@ -12,7 +12,6 @@
 
 @mixin add-flex($direction) {
     display: flex;
-    //justify-content: center;
     align-items: center;
     justify-items: center;
 
@@ -20,20 +19,20 @@
 }
 
 @font-face {
-    font-family: "Nunito";
+    font-family: "nunito";
     src: url('../assets/fonts/Nunito/Nunito-VariableFont_wght.ttf');
 }
 
 body {
     background: #4077c8;
-    font-family: nunito, sans-serif;
+    font-family: 'nunito', sans-serif;
 
     main {
         @include flex-center();
-        height: 100vh;
+        height: 90vh;
 
         .form-container {
-            height: 95vh;
+            height: 75vh;
             margin: 0 auto;
 
             h2 {
@@ -81,11 +80,13 @@ body {
                 width: calc(100% - 2em);
                 padding: 18px 0 18px 2em;
                 background: rgba(255, 255, 255, .2);
-                color: black;
+                color: #ccc;
                 outline: none;
                 border: 2px solid #ccc;
 
                 font-weight: 700;
+
+                transition: border-color 0.3s;
 
                 &::placeholder {
                     font-family: 'nunito', sans-serif;
@@ -94,16 +95,28 @@ body {
                 }
 
                 &:focus {
-                    border: 2px solid #aaa;
+                    border: 2px solid #888;
+                    color: #bbb;
+
+                    &::placeholder {
+                        color: #eee;
+                    }
                 }
             }
 
             .button {
+                outline: none;
                 width: 60%;
-                box-shadow: 0 8px 16px 0 rgba(0,0,0,.2);
+                box-shadow: 0 8px 16px 0 rgba(0, 0, 0, .2);
+
                 input {
+
+                    font-family: 'nunito', sans-serif;
                     background: #f25d5d;
+                    font-weight: 900;
+                    font-size: 16px;
                     color: #eee;
+                    transition: background-color 0.3s;
 
                     &:hover {
                         background: #d54e4e;
