@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src: url("../assets/fonts/Nunito/Nunito-VariableFont_wght.ttf");
+}
+body {
+  background: #4077c8;
+  font-family: nunito, sans-serif;
+}
+body main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+body main .form-container {
+  height: 95vh;
+  margin: 0 auto;
+}
+body main .form-container h2 {
+  font-size: 30px;
+  color: #eee;
+  max-width: 90%;
+  text-align: center;
+  padding-bottom: 1rem;
+}
+body main .register-form {
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-items: center;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  width: 90vw;
+  background-image: url(../assets/images/form-v9.jpg);
+}
+body main .register-form .input-container {
+  height: 80%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-items: center;
+  flex-direction: column;
+  justify-content: space-around;
+}
+body main .register-form .input-container {
+  width: 90%;
+}
+body main .register-form .input {
+  width: 90%;
+}
+body main .register-form input {
+  width: 100%;
+  padding: 18px 0 18px 0;
+  background: red;
+  border-radius: 60px;
+}
+body main .register-form .form-input {
+  width: calc(100% - 2em);
+  padding: 18px 0 18px 2em;
+  background: rgba(255, 255, 255, 0.2);
+  color: black;
+  outline: none;
+  border: 2px solid #ccc;
+  font-weight: 700;
+}
+body main .register-form .form-input::-moz-placeholder {
+  font-family: "nunito", sans-serif;
+  font-size: 16px;
+  color: white;
+}
+body main .register-form .form-input:-ms-input-placeholder {
+  font-family: "nunito", sans-serif;
+  font-size: 16px;
+  color: white;
+}
+body main .register-form .form-input::placeholder {
+  font-family: "nunito", sans-serif;
+  font-size: 16px;
+  color: white;
+}
+body main .register-form .form-input:focus {
+  border: 2px solid #aaa;
+}
+body main .register-form .button {
+  width: 60%;
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+}
+body main .register-form .button input {
+  background: #f25d5d;
+  color: #eee;
+}
+body main .register-form .button input:hover {
+  background: #d54e4e;
+}/*# sourceMappingURL=main.css.map */

@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin add-flex($direction) {
+    display: flex;
+    //justify-content: center;
+    align-items: center;
+    justify-items: center;
+
+    flex-direction: $direction;
+}
+
+@font-face {
+    font-family: "Nunito";
+    src: url('../assets/fonts/Nunito/Nunito-VariableFont_wght.ttf');
+}
+
+body {
+    background: #4077c8;
+    font-family: nunito, sans-serif;
+
+    main {
+        @include flex-center();
+        height: 100vh;
+
+        .form-container {
+            height: 95vh;
+            margin: 0 auto;
+
+            h2 {
+                font-size: 30px;
+                color: #eee;
+                max-width: 90%;
+                text-align: center;
+                padding-bottom: 1rem;
+            }
+        }
+
+        .register-form {
+            border-radius: 15px;
+            @include add-flex(column);
+            justify-content: center;
+
+            .input-container {
+                height: 80%;
+                width: 100%;
+                @include add-flex(column);
+                justify-content: space-around;
+            }
+
+            height: 100%;
+            width: 90vw;
+
+            background-image: url(../assets/images/form-v9.jpg);
+
+            .input-container {
+                width: 90%;
+            }
+
+            .input {
+                width: 90%;
+            }
+
+            input {
+                width: 100%;
+                padding: 18px 0 18px 0;
+                background: red;
+                border-radius: 60px;
+            }
+
+            .form-input {
+                width: calc(100% - 2em);
+                padding: 18px 0 18px 2em;
+                background: rgba(255, 255, 255, .2);
+                color: black;
+                outline: none;
+                border: 2px solid #ccc;
+
+                font-weight: 700;
+
+                &::placeholder {
+                    font-family: 'nunito', sans-serif;
+                    font-size: 16px;
+                    color: white;
+                }
+
+                &:focus {
+                    border: 2px solid #aaa;
+                }
+            }
+
+            .button {
+                width: 60%;
+                box-shadow: 0 8px 16px 0 rgba(0,0,0,.2);
+                input {
+                    background: #f25d5d;
+                    color: #eee;
+
+                    &:hover {
+                        background: #d54e4e;
+                    }
+                }
+            }
+        }
+    }
+}
