@@ -36,6 +36,8 @@ body main .register-form {
   justify-items: center;
   flex-direction: column;
   justify-content: center;
+  min-height: 500px;
+  max-width: 975px;
   height: 100%;
   width: 90vw;
   background-image: url(../assets/images/form-v9.jpg);
@@ -43,11 +45,16 @@ body main .register-form {
 body main .register-form .input-container {
   height: 80%;
   width: 100%;
+  justify-content: space-around;
+}
+body main .register-form .input-container .row {
   display: flex;
   align-items: center;
   justify-items: center;
   flex-direction: column;
-  justify-content: space-around;
+}
+body main .register-form .input-container .row .input {
+  margin: 0.5rem 0 0.5rem 0;
 }
 body main .register-form .input-container {
   width: 90%;
@@ -114,4 +121,29 @@ body main .register-form .button input {
 }
 body main .register-form .button input:hover {
   background: #d54e4e;
+}
+
+@media screen and (min-width: 768px) {
+  body main .form-container {
+    min-height: 600px;
+  }
+  body main .register-form .input-container {
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+  }
+  body main .register-form .input-container .row {
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    flex-direction: row;
+    padding: 1rem 0 1rem 0;
+    justify-content: center;
+  }
+  body main .register-form .input-container .row .input {
+    margin: 0.5rem 1rem 0.5rem 1rem;
+  }
+  body main .register-form .input-container .row .button {
+    width: 25%;
+  }
 }/*# sourceMappingURL=main.css.map */

@@ -49,11 +49,20 @@ body {
             @include add-flex(column);
             justify-content: center;
 
+            min-height: 500px;
+            max-width: 975px;
+
             .input-container {
                 height: 80%;
                 width: 100%;
-                @include add-flex(column);
+                
                 justify-content: space-around;
+                .row {
+                    @include add-flex(column);
+                    .input {
+                        margin: 0.5rem 0 0.5rem 0;
+                    }
+                }
             }
 
             height: 100%;
@@ -72,7 +81,7 @@ body {
             input {
                 width: 100%;
                 padding: 18px 0 18px 0;
-                
+
                 border-radius: 60px;
             }
 
@@ -127,8 +136,33 @@ body {
     }
 }
 
-// @media screen and (min-width: 768px) {
-//     .input-container {
+@media screen and (min-width: 768px) {
+    body {
+        main {
+            .form-container {
+                min-height: 600px;
+            }
+            .register-form {
+                
+                .input-container {
+                    height: 50%;
+                    display: flex;
+                    flex-direction: column;
+                    .row {
+                        @include add-flex(row);
+                        padding: 1rem 0 1rem 0;
+                        justify-content: center;
+                        .input {
 
-//     }
-// }
+                            margin: 0.5rem 1rem 0.5rem 1rem;
+                        }
+                        .button {
+                            width: 25%;
+                        }
+                    }
+                    
+                }
+            }
+        }
+    }
+}
