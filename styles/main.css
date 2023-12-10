@@ -16,18 +16,24 @@ body main {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 90vh;
+  height: 75vh;
 }
 body main .form-container {
   height: 75vh;
+  max-height: 600px;
   margin: 0 auto;
 }
 body main .form-container h2 {
-  font-size: 30px;
+  font-size: 35px;
   color: #eee;
   max-width: 90%;
   text-align: center;
   padding-bottom: 1rem;
+}
+body main .form-container .bar {
+  background: white;
+  height: 3px;
+  width: 5rem;
 }
 body main .register-form {
   border-radius: 15px;
@@ -36,16 +42,15 @@ body main .register-form {
   justify-items: center;
   flex-direction: column;
   justify-content: center;
-  min-height: 500px;
+  min-height: 565px;
+  max-height: 650px;
   max-width: 975px;
-  height: 100%;
   width: 90vw;
   background-image: url(../assets/images/form-v9.jpg);
 }
 body main .register-form .input-container {
   height: 80%;
-  width: 100%;
-  justify-content: space-around;
+  justify-content: space-evenly;
 }
 body main .register-form .input-container .row {
   display: flex;
@@ -129,8 +134,12 @@ body main .register-form .button input:hover {
   }
   body main .register-form .input-container {
     height: 50%;
+    width: 80%;
     display: flex;
     flex-direction: column;
+  }
+  body main .register-form .input-container .row.row-three {
+    padding-top: 2rem;
   }
   body main .register-form .input-container .row {
     display: flex;

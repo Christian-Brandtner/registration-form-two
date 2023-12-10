@@ -29,18 +29,24 @@ body {
 
     main {
         @include flex-center();
-        height: 90vh;
+        height: 75vh;
 
         .form-container {
             height: 75vh;
+            max-height: 600px;
             margin: 0 auto;
 
             h2 {
-                font-size: 30px;
+                font-size: 35px;
                 color: #eee;
                 max-width: 90%;
                 text-align: center;
                 padding-bottom: 1rem;
+            }
+            .bar {
+                background: white;
+                height: 3px;
+                width: 5.0rem;
             }
         }
 
@@ -48,24 +54,25 @@ body {
             border-radius: 15px;
             @include add-flex(column);
             justify-content: center;
-
-            min-height: 500px;
+            min-height: 565px;
+            max-height: 650px;
             max-width: 975px;
 
             .input-container {
                 height: 80%;
-                width: 100%;
                 
-                justify-content: space-around;
+
+                justify-content: space-evenly;
+
                 .row {
                     @include add-flex(column);
+
                     .input {
                         margin: 0.5rem 0 0.5rem 0;
                     }
                 }
             }
 
-            height: 100%;
             width: 90vw;
 
             background-image: url(../assets/images/form-v9.jpg);
@@ -142,25 +149,33 @@ body {
             .form-container {
                 min-height: 600px;
             }
+
             .register-form {
-                
+
                 .input-container {
                     height: 50%;
+                    width: 80%;
                     display: flex;
                     flex-direction: column;
+                    .row.row-three {
+                        padding-top: 2rem;
+                    }
                     .row {
                         @include add-flex(row);
                         padding: 1rem 0 1rem 0;
                         justify-content: center;
+
                         .input {
 
                             margin: 0.5rem 1rem 0.5rem 1rem;
                         }
+
                         .button {
                             width: 25%;
                         }
+                        
                     }
-                    
+
                 }
             }
         }
