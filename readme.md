@@ -1,1 +1,1 @@
-A template readme file to be filled in upon the start and finish of a new project.
+A project to work on converting design files to actual pages. This project is mostly based around a colorlib page. https://colorlib.com/etc/regform/colorlib-regform-35/
