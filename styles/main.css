@@ -11,6 +11,10 @@
 body {
   background: #4077c8;
   font-family: "nunito", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
 }
 body main {
   display: flex;

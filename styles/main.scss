@@ -26,7 +26,8 @@
 body {
     background: #4077c8;
     font-family: 'nunito', sans-serif;
-
+    @include flex-center();
+    height: 100vh;
     main {
         @include flex-center();
         height: 75vh;
