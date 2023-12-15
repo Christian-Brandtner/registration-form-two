@@ -38,6 +38,7 @@ body main .form-container .bar {
   background: white;
   height: 3px;
   width: 5rem;
+  margin-bottom: 1rem;
 }
 body main .register-form {
   border-radius: 15px;
