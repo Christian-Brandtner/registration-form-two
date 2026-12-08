@@ -9,7 +9,7 @@
   src: url("../assets/fonts/Nunito/Nunito-VariableFont_wght.ttf");
 }
 body {
-  background: #4077c8;
+  background: #0c131d;
   font-family: "nunito", sans-serif;
   display: flex;
   align-items: center;
@@ -50,8 +50,6 @@ body main .register-form {
   min-height: 565px;
   max-height: 650px;
   max-width: 975px;
-  width: 90vw;
-  background-image: url(../assets/images/form-v9.jpg);
 }
 body main .register-form .input-container {
   height: 80%;
@@ -65,6 +63,10 @@ body main .register-form .input-container .row {
 }
 body main .register-form .input-container .row .input {
   margin: 0.5rem 0 0.5rem 0;
+}
+body main .register-form {
+  width: 90vw;
+  background-image: url(../assets/images/form-v9.jpg);
 }
 body main .register-form .input-container {
   width: 90%;
@@ -92,11 +94,6 @@ body main .register-form .form-input::-moz-placeholder {
   font-size: 16px;
   color: white;
 }
-body main .register-form .form-input:-ms-input-placeholder {
-  font-family: "nunito", sans-serif;
-  font-size: 16px;
-  color: white;
-}
 body main .register-form .form-input::placeholder {
   font-family: "nunito", sans-serif;
   font-size: 16px;
@@ -107,9 +104,6 @@ body main .register-form .form-input:focus {
   color: #bbb;
 }
 body main .register-form .form-input:focus::-moz-placeholder {
-  color: #eee;
-}
-body main .register-form .form-input:focus:-ms-input-placeholder {
   color: #eee;
 }
 body main .register-form .form-input:focus::placeholder {
